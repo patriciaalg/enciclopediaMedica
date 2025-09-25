@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Formulario de Contacto - Enciclopedia Médica</title>
+</head>
+<body>
+<header>
+<h1>Enciclopedia Médica</h1>
+<nav>
+<ul>
+<li><a href="../INDICE/index.html">Inicio</a></li>
+<li><a href="../../BUSCADOR/buscador.html">Buscador</a></li>
+<li><a href="../FORMULARIO/formulario.html">Contacto</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<h2>Formulario de Contacto</h2>
+<p>Rellena el siguiente formulario para ponerte en contacto con nosotros. Los campos
+marcados son obligatorios.</p>
+<form action="../FORMULARIO/RESPUESTA/respuesta.html" method="post">
+<!-- Asunto -->
+<label for="asunto">Asunto: *</label><br>
+<input type="text" id="asunto" name="asunto" required><br><br>
+<label for="comentario">Comentario o pregunta: *</label><br>
+<textarea id="comentario" name="comentario" rows="5" cols="40"
+required></textarea><br><br>
+<label for="yo-soy">Yo soy:</label><br>
+<select id="yo-soy" name="yo-soy">
+<option value="paciente">Paciente</option>
+<option value="cientifico">Científico</option>
+<option value="medico">Médico</option>
+<option value="educador">Educador</option>
+<option value="fabricante">Fabricante</option>
+<option value="periodista">Periodista</option>
+</select><br><br>
+<label for="fecha">Fecha de nacimiento:</label><br>
+<input type="date" id="fecha" name="fecha"><br><br>
+<fieldset>
+
+<legend>Sexo:</legend>
+<input type="radio" id="hombre" name="sexo" value="hombre">
+<label for="hombre">Hombre</label>
+<input type="radio" id="mujer" name="sexo" value="mujer">
+<label for="mujer">Mujer</label>
+<input type="radio" id="otro" name="sexo" value="otro">
+<label for="otro">Otro</label>
+</fieldset><br>
+<label for="email">Correo electrónico:</label><br>
+<input type="email" id="email" name="email"><br><br>
+<fieldset>
+<legend>Opciones:</legend>
+<input type="checkbox" id="info" name="info">
+<label for="info">Deseo recibir más información</label>
+</fieldset><br>
+<button type="submit">Enviar<a href="../FORMULARIO/RESPUESTA/respuesta.html"></a></button>
+</form>
+</main>
+<footer>
+<p>Autores: Ibtissam Jadiani Haani y Patricia González Alonso | &copy; 2025
+Enciclopedia Médica</p>
+</footer>
+</body>
+</html>

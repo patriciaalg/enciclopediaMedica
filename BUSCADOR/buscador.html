@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8"/>
+        <title>Buscador-Enciclopedía</title>
+    </head>
+    <body>
+        <header>
+            <h1>Buscador de la Enciclopedía</h1>
+              <nav>
+                <a href="../INDICE/index.html">Inicio</a>
+              </nav>
+            <p class="hint">Los campos que contengan (*) son obligatorios, los que no lo tengan son opcionales</p>
+        </header>
+        <main>
+            <form id="formulario de búsqueda" novalidare>
+                <div class="full">
+                    <label for="descripción">Descripción*</label>
+                    <input type="text" id="descripción" name="descripción" placeholder="P.E.: infección ocular">
+                </div>
+                <div>
+                    <label for="causas">Causas</label>
+                    <input type="text" id="causas" name="causas" placeholder="P.E.:bacteria, virus"/>
+                </div>
+                 <div>
+                    <label for="tratamiento">Tratamiento</label>
+                    <input type="text" id="tratamiento" name="tratamiento" placeholder="P.E.:reposo, diálisis"/>
+                </div>
+                <div>
+                    <fieldset>
+                        <legend>Síntomas que has experimentado:</legend>
+                        <input type="checkbox" id="fiebre" name="sintoma" value="fiebre">
+                        <label for="fiebre">Fiebre</label><br>
+
+                        <input type="checkbox" id="vómito" name="sintoma" value="vómito">
+                        <label for="vómito">Vómito</label><br>
+
+                        <input type="checkbox" id="dolor_muscualr" name="sintoma" value="dolor_muscular">
+                        <label for="dolor_muscular">Dolor muscular</label><br>
+
+                        <input type="checkbox" id="tos" name="sintoma" value="tos">
+                        <label for="tos">Tos</label><br>
+
+                        <input type="checkbox" id="fatiga" name="sintoma" value="fatiga">
+                        <label for="fatifa">Fatiga</label><br>
+
+                        <input type="checkbox" id="diarrea" name="sintoma" value="diarrea">
+                        <label for="diarrea">Diarrea</label><br>
+                    </fieldset>
+                </div>
+                <div>
+                    <fieldset>
+                        <legend>Pruebas médicas:</legend>
+                        <input type="checkbox" id="analisis_sangre" name="prueba" value="analisis_sangre">
+                        <label for="analisis_sangre">Análisis de sangre</label><br>
+
+                        <input type="checkbox" id="radiografia" name="prueba" value="radiografia">
+                        <label for="radiografia">Radiografía (RX)</label><br>
+
+                        <input type="checkbox" id="ecografía" name="prueba" value="ecografía">
+                        <label for="ecografía">Ecografía</label><br>
+
+                        <input type="checkbox" id="resonancia_magnética" name="prueba" value="resonancia_magnética">
+                        <label for="resonancia_magnética">Resonancia magnética (RM)</label><br>
+
+                        <input type="checkbox" id="Tomografía_computarizada" name="prueba" value="Tomografía_computarizada">
+                        <label for="Tomografía_computarizada">Tomografía computarizada</label><br>
+
+                        <input type="checkbox" id="analisis_orina" name="prueba" value="analisis_orina">
+                        <label for="analisis_orina">Análisis de orina</label><br>
+                    </fieldset>
+                </div>
+                <div>
+                    <fieldset>
+                    <legend>Expectativas:</legend>
+                    <input type="radio" id="negativas" name="expectativas" value="negativas">
+                    <label for="negativas">Negativas</label><br>
+                    <input type="radio" id="sin_definir" name="expectativas" value="sin_definir">
+                    <label for="sin_definir">Sin definir</label><br>
+                    <input type="radio" id="positivas" name="expectativas" value="positivas">
+                    <label for="positivas">Positivas</label><br>
+                    </fieldset>
+                </div>
+            </form>
+             <footer>
+        <nav>
+            <button type="submit">Buscar<a href="../BUSCADOR/ERROR_BUSQUEDA/error_busqueda.html"></a></button>
+        </nav>
+    </footer>
+        </main>
+     <footer>
+        <nav>
+            <a href="../ERROR/error.html">Derechos de autor</a>
+            <a href="../ERROR/error.html">Política de privacidad</a>
+            <a href="../INDICE/index.html">Accesibilidad</a>
+        </nav>
+    </footer>
+    </body>
+</html>
